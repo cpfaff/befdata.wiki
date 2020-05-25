@@ -29,35 +29,7 @@ Production
 
 * ...
 
-Roles
-===
 
-BEFdata has a role system to adjust rights of logged in users. Depending on
-the role of the user the user-interface will offer more or less options (e.g.
-managing datasets of others and voting for new projects). The currently
-available roles are listed below and described below:
-
-* Admin
-
-The administrator is the super-user account and has the right to do anything
-from adding and manging users, managing projects and dataset up to project
-board related tasks. Here he can decide and vote vote for new projects, or take
-action and vote in the name of other users.
-
-* Data Admin
-
-The data administrator is allowed to manage the data of all users. He can add
-new datasets, mange the data and the metadata of other users.
-
-* Project board
-
-Members of the project board take a leading role in guiding the overall
-project. They have the first decision about new research proposals.
-
-* alumni
-
-They have no special rights. This role keeps old project members for reference
-purposes.
 
 First login
 ===
@@ -95,6 +67,35 @@ bar. Here you find a plus button which you can click on to add a user.
 * Fill out the form for the user.
 
 [[assets/images/staff_add_user_form.png|alt=addUserForm]]
+
+BEFdata has a role system to adjust rights of logged in users. Depending on the
+role of the user the user-interface will offer more or less options (e.g.
+managing datasets of others and voting for new projects). The currently
+available roles are listed below and described below:
+
+* Admin
+
+The administrator is the super-user account and has the right to do anything
+from adding and manging users, managing projects and dataset up to project
+board related tasks. Here he can decide and vote vote for new projects, or take
+action and vote in the name of other users.
+
+* Data Admin
+
+The data administrator is allowed to manage the data of all users. He can add
+new datasets, mange the data and the metadata of other users.
+
+* Project board
+
+Members of the project board take a leading role in guiding the overall
+project. They have the first decision about new research proposals.
+
+* alumni
+
+They have no special rights. This role keeps old project members for reference
+purposes.
+
+
 
 
 Add Data
