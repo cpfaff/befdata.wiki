@@ -9,14 +9,16 @@ Setup
 ===
 
 The following sections detail how to setup BEF-Data. Here we distinguish
-between setting up a development environment on a local computer (here a Linux
-machine) and a production environment which is serving the application to the
-public via a web-server.
+between setting up a development environment on a local computer and a
+production environment which is serving the application to the public via a
+web-server.
 
 Development
 ====
 
-*
+You can setup a Ruby-On-Rail development environment on every operating System.
+This sections describes setting up a development environment for BEF-Data on
+Linux machine.
 
 
 Production
@@ -30,13 +32,22 @@ Usage
 First login
 ===
 
-The application comes with a predefined administrator account. After the
-installation you can login with this account and the default credentials. It is
-advised to change the password of the administrator account on the first login.
-You can do this in the user profile page.
+BEF-Data comes with a predefined administrator account. After the setup you can
+use this login with its default password. It is advised to change the password
+of the administrator account right on the first login. You can do this in the
+user profile page.
 
-* username: admin
-* password: test
+Default:
+
+* username: `admin`
+* password: `test`
+
+Change:
+
+* Click > User Icon (in the top right)
+* Click > Pen Icon (in the right bar)
+* Edit User
+* Save User
 
 Create accounts
 ====
