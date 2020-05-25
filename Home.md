@@ -32,7 +32,7 @@ Production
 
 
 First login
-===
+====
 
 BEFdata comes with a predefined administrator account. After the setup you can
 use this login with its default password. It is advised to change the password
@@ -102,10 +102,9 @@ Add Data
 ====
 
 BEFdata accepts data in Excel (2013) and CSV format. It provides a predefined
-spreadsheet which contains metadata and the data of a single research project
-in one place. This format is used preferably for data exchange. You can
-download the template from your Instance of BEFdata and fill it out for your
-data collection!
+spreadsheet which holds metadata and the data of a research project in a single
+place. The template can be downloaded from your Instance of BEFdata. You can
+use it to fill it out with your data and metadata!
 
 * Click on datasets:
 
@@ -122,10 +121,6 @@ you can download the template.
 
 [[assets/images/datasets_add_dataset_options.png]]
 
-
-
-
-
 Access level | Description
 --- | ---
 Visible for public | Dataset is visible for visitors to the site. This is the default setting.
@@ -133,5 +128,25 @@ Free for public | Dataset is open access, visitors to the site can download.
 Free for members | Members of the same project a dataset belongs to can download.
 Free within projects | Members of the collaboration can download, thus, all authenticated users with login access.
 
+
+Validate Data
+====
+
+After uploading data there often remain invalid values. Each data column is
+validated against the data group it was assigned to, depending on its Data
+type. Each data group stores it's own controlled vocabulary, the Categories. If
+during validation there are categories detected, that are new to the data
+group, then these values are flagged as invalid and are presented to the user.
+You can then either correct the values or accept them as correct.
+
+Below there are the steps to follow when approving invalid categories: 1)
+follow the "Approve" link, 2) follow the link to the data column in question,
+3) follow the link to the page for invalid values. On this page you can 4) type
+in the correct values online or download a .csv file to correct the values on
+your local machine.
+
+
+* Single Columns
+* Quick approval
 
 
