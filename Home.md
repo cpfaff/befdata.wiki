@@ -64,6 +64,6 @@ bar. Here you find a plus button which you can click on to add a user.
 
 * Fill out the form for the user.
 
-[[assets/images/staff_add_user.png|alt=addUserForm]]
+[[assets/images/staff_add_user_form.png|alt=addUserForm]]
 
 
