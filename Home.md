@@ -49,10 +49,10 @@ for other users. Follow the steps below to create a new user:
 You get the index of your staff. On the right hand side you find the action
 bar. Here you find a plus button which you can click on to add a user.
 
-[[https://github.com/ctpfaff/befdata/wikik/assets/images/staff_add_user|alt=addUser]]
+[[https://github.com/ctpfaff/befdata/wikik/assets/images/staff_add_user.png|alt=addUser]]
 
 * Fill out the form for the user.
 
-[[https://github.com/ctpfaff/befdata/wikik/assets/images/staff_add_user|alt=addUser]]
+[[https://github.com/ctpfaff/befdata/wikik/assets/images/staff_add_user.png|alt=addUser]]
 
 
