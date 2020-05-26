@@ -139,15 +139,28 @@ download the template.
 
 [[assets/images/datasets_add_dataset_options.png]]
 
-* You get a spreadsheet with 5 sheets. The fields in the spreadsheet come with
-  help text associated to help guide you in filling out the document. The first
-  sheet contains general metadata, the second contains acknowlegements, the
-  third contains a detailed description for the columns in your raw data (e.g.
-  data groups, units, etc), the fourth contains metadata about categorical
-  columns (abbreviations, long forms and descriptions) and the last sheet
-  holds your raw data.
+You download a spreadsheet with 5 sheets. The fields in the spreadsheet come
+with help text associated to help guide you in filling out the document.
+
+The first sheet contains general metadata
 
 [[assets/images/workbook_sheet_one.png]]
+
+The second contains acknowledgements
+
+[[assets/images/workbook_sheet_two.png]]
+
+The third contains a detailed description for the columns in your raw data
+(e.g. data groups, units, etc)
+
+[[assets/images/workbook_sheet_three.png]]
+
+The fourth contains metadata about categorical columns (abbreviations, long
+forms and descriptions)
+
+[[assets/images/workbook_sheet_four.png]]
+
+The last sheet is an empty one which you can fill with your raw data.
 
 Upload
 
