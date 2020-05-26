@@ -68,51 +68,51 @@ Create accounts (admin)
 At the moment there is no user self registration. Administrators can create
 accounts for other users in the project. The steps below create a new user:
 
-* Click on staff:
+Click on staff:
 
 You get the index of your staff. On the right hand side you find the action
 bar. Here you find a plus button which you can click on to add a user.
 
 [[assets/images/staff_add_user.png]]
 
-* Fill out the form for the user.
+Fill out the form for the user.
 
 [[assets/images/staff_add_user_form.png]]
+
+Select Roles:
 
 BEFdata has a role system to adjust rights of logged in users. Depending on the
 role of the user the user-interface will offer more or less options (e.g.
 managing datasets of others and voting for new projects). The currently
 available roles are listed below and described below:
 
-* Admin
+[[assets/images/user_form_edit_roles.png]]
+
+Admin
 
 The administrator is the super-user account and has the right to do anything
 from adding and manging users, managing projects and dataset up to project
 board related tasks. Here he can decide and vote vote for new projects, or take
 action and vote in the name of other users.
 
-* Data Admin
+Data Admin
 
 The data administrator is allowed to manage the data of all users. He can add
 new datasets, mange the data and the metadata of other users.
 
-* Project board
+Project Board
 
 Members of the project board take a leading role in guiding the overall
 project. When a new proposal is created in the project, they have the first
 vote if this proposal is going to be accepted or not (or under which
 conditions, see also the paper proposals section).
 
-* alumni
+Alumni
 
 They have no special rights. This role keeps old project members for reference
 purposes.
 
 You can adjust these roles while creating or editing a user profile.
-
-
-[[assets/images/user_form_edit_roles.png]]
-
 
 Add Data
 ====
