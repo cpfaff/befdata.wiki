@@ -52,17 +52,18 @@ Change:
 
 [[assets/images/top_navigation_bar.png]]
 
-* Click > Pen Icon (in the right bar)
+* Click > Metadata Icon (in the right bar under the Pen)
 
 [[assets/images/right_user_action_bar.png]]
 
-* Edit the User
+* Edit the User (scroll down to login information)
 
 [[assets/images/user_form_edit_password.png]]
 
 * Save User
 
-Create accounts
+
+Create accounts (admin)
 ====
 
 At the moment there is no user self registration. Administrators can create
@@ -73,11 +74,11 @@ accounts for other users in the project. The steps below create a new user:
 You get the index of your staff. On the right hand side you find the action
 bar. Here you find a plus button which you can click on to add a user.
 
-[[assets/images/staff_add_user.png|alt=addUser]]
+[[assets/images/staff_add_user.png]]
 
 * Fill out the form for the user.
 
-[[assets/images/staff_add_user_form.png|alt=addUserForm]]
+[[assets/images/staff_add_user_form.png]]
 
 BEFdata has a role system to adjust rights of logged in users. Depending on the
 role of the user the user-interface will offer more or less options (e.g.
@@ -99,12 +100,19 @@ new datasets, mange the data and the metadata of other users.
 * Project board
 
 Members of the project board take a leading role in guiding the overall
-project. They have the first decision about new research proposals.
+project. When a new proposal is created in the project, they have the first
+vote if this proposal is going to be accepted or not (or under which
+conditions, see also the paper proposals section).
 
 * alumni
 
 They have no special rights. This role keeps old project members for reference
 purposes.
+
+You can adjust these roles while creating or editing a user profile.
+
+
+[[assets/images/user_form_edit_roles.png]]
 
 
 Add Data
