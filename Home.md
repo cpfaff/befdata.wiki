@@ -123,7 +123,7 @@ spreadsheet which stores metadata and data of a single research project in a
 one place. The template can be downloaded (see below) from your Instance of
 BEFdata and you can use it to fill it out with your data and metadata!
 
-Get a template Spreadheet:
+Get a template Spreadsheet:
 
 First click on datasets. On the right hand side you find the action bar. Here
 you find a plus button which you can click on to add a datasets to the database
