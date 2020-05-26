@@ -100,30 +100,34 @@ Add Data
 ====
 
 Datasets can be added in several ways. BEFdata accepts data in Excel (2013) and
-CSV format. It provides a predefined spreadsheet which stores metadata and data
-of a research project in a single place. The template can be downloaded from
-your Instance of BEFdata. You can use it to fill it out with your data and
-metadata!
+CSV format. For the best results and convenience It provides a predefined
+spreadsheet which stores metadata and data of a single research project in a
+one place. The template can be downloaded (see below) from your Instance of
+BEFdata and you can use it to fill it out with your data and metadata!
 
-* Click on datasets:
+Get a template Spreadheet:
 
-You get the index of datasets. On the right hand side you find the action bar.
-Here you find a plus button which you can click on to add a datasets.
+First click on datasets. On the right hand side you find the action bar. Here
+you find a plus button which you can click on to add a datasets to the database
+database.
 
 [[assets/images/datasets_add_dataset.png]]
 
-It will present you with an options page for uploading datasets. On the right
-hand side you find some help text for each of the data exchange options. Here
-you can download the template.
+It will present you with a page for uploading datasets. On the right hand side
+you find some help text for each of the data exchange options. Here you can
+download the template.
 
 * Click on the help text highlighted reading "empty workbook template"
 
 [[assets/images/datasets_add_dataset_options.png]]
 
-* You get a spreadsheet with 5 sheets. The fields come with help text
-  associated to guide you in filling out the document. The last sheet contains
-  your raw data. When you are done continue with uploading and adding your data
-  to the database.
+* You get a spreadsheet with 5 sheets. The fields in the spreadsheet come with
+  help text associated to help guide you in filling out the document. The first
+  sheet contains general metadata, the second contains acknowlegements, the
+  third contains a detailed description for the columns in your raw data (e.g.
+  data groups, units, etc), the fourth contains metadata about categorical
+  columns (abbreviations, long forms and descriptions) and the last sheet
+  holds your raw data.
 
 [[assets/images/workbook_sheet_one.png]]
 
