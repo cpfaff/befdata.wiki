@@ -5,14 +5,10 @@ BEFdata is a web based research database and data management system. It makes
 it easy to store and harmonize data which is originating from different but
 related research groups. It comes with an integration into the R statistical
 environment for analysing the data. Thus it allows a research unit to host,
-share, document, and analyse its data.
-
-Purpose of this wiki
-===
-
-In this wiki you find all information which is required in the context of
-BEFdata. It includes instructions on how to setup a production system, and all
-documentation about administration and the end-user tasks.
+share, document, and analyse its data. In this wiki you find all information
+which is required in the context of BEFdata. It includes instructions on how to
+setup a production system, and all documentation about administration and the
+end-user tasks.
 
 Setup
 ===
