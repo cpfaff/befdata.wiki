@@ -1,13 +1,15 @@
 Welcome to the BEFdata documentation wiki
 ==
 
-BEFdata is a web based research data base and data management system. It makes it
-easy to store and harmonize data originating from different research groups. It
-also comes with an integration into the R statistical environment for analysing
-the data. In the wiki you find all information which is required in the context
-of BEFdata. It includes instructions on how to setup a production system, and
-all the documentation required from the administration up to all the end-user
-tasks.
+BEFdata is a web based research database and data management system. It makes
+it easy to store and harmonize data which is originating from different but
+related research groups. It comes with an integration into the R statistical
+environment for analysing the data. Thus it allows a research unit to host,
+share, document, and analyse its data.
+
+In this wiki you find all information which is required in the context of
+BEFdata. It includes instructions on how to setup a production system, and all
+documentation about administration and the end-user tasks.
 
 Setup
 ===
@@ -19,8 +21,8 @@ and a production system serving the application to the public via a web-server.
 Development
 ====
 
-This sections describes setting up a development environment for the BEFdata
-application on a Linux machine.
+This sections describes how to set up a development environment for BEFdata on
+a Linux machine.
 
 * ...
 
@@ -36,7 +38,7 @@ First login
 
 BEFdata comes with a predefined administrator account. After the setup you can
 use this login with its default password. It is advised to change the password
-of the administrator account right on the first login. You can do this in the
+of the administrator account right on the first login. You can do this on the
 user profile page.
 
 Default:
@@ -47,8 +49,17 @@ Default:
 Change:
 
 * Click > User Icon (in the top right)
+
+[[assets/images/top_navigation_bar.png]]
+
 * Click > Pen Icon (in the right bar)
-* Edit User
+
+[[assets/images/right_user_action_bar.png]]
+
+* Edit the User
+
+[[assets/images/user_form_edit_password.png]]
+
 * Save User
 
 Create accounts
@@ -131,7 +142,11 @@ download the template.
 
 [[assets/images/workbook_sheet_one.png]]
 
-* Select your file for upload
+Upload
+
+When you have finished the workook you can upload and import it into the
+database. Therefore simply select youf file for upload. Click on "create" and
+wait.
 
 [[assets/images/datasets_add_dataset_options.png]]
 
