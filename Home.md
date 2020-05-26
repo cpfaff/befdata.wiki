@@ -96,15 +96,14 @@ They have no special rights. This role keeps old project members for reference
 purposes.
 
 
-
-
 Add Data
 ====
 
-BEFdata accepts data in Excel (2013) and CSV format. It provides a predefined
-spreadsheet which holds metadata and the data of a research project in a single
-place. The template can be downloaded from your Instance of BEFdata. You can
-use it to fill it out with your data and metadata!
+Datasets can be added in several ways. BEFdata accepts data in Excel (2013) and
+CSV format. It provides a predefined spreadsheet which stores metadata and data
+of a research project in a single place. The template can be downloaded from
+your Instance of BEFdata. You can use it to fill it out with your data and
+metadata!
 
 * Click on datasets:
 
@@ -118,6 +117,17 @@ hand side you find some help text for each of the data exchange options. Here
 you can download the template.
 
 * Click on the help text highlighted reading "empty workbook template"
+
+[[assets/images/datasets_add_dataset_options.png]]
+
+* You get a spreadsheet with 5 sheets. The fields come with help text
+  associated to guide you in filling out the document. The last sheet contains
+  your raw data. When you are done continue with uploading and adding your data
+  to the database.
+
+[[assets/images/workbook_sheet_one.png]]
+
+* Select your file for upload
 
 [[assets/images/datasets_add_dataset_options.png]]
 
