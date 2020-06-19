@@ -298,21 +298,35 @@ Validate Data
 
 After uploading data there often remain invalid values. Each data column is
 validated against the data group it was assigned to, depending on its Data
-type. Each data group stores it's own controlled vocabulary, the Categories. If
+type.
+
+| Type  | Explanation |
+| --- | --- |
+| text | is not validated but saved as is. |
+| year | is first checked for [[Categories]] and then saved as date. Invalid values have to be validated and/or saved as categories. |
+| date | is first checked for [[Categories]] and then saved as date. Invalid values have to be validated and/or saved as categories. |
+| number | is first checked for [[Categories]] and then saved as number. Invalid values have to be validated and/or saved as categories. |
+| category | is checked for [[Categories]] and then saved as number. Invalid values have to be validated and/or saved as categories. |
+
+Each data group stores it's own controlled vocabulary, the Categories. If
 during validation there are categories detected, that are new to the data
 group, then these values are flagged as invalid and are presented to the user.
 You can then either correct the values or accept them as correct.
 
-Below there are the steps to follow when approving invalid categories: 1)
-follow the "Approve" link, 2) follow the link to the data column in question,
-3) follow the link to the page for invalid values. On this page you can 4) type
-in the correct values online or download a .csv file to correct the values on
-your local machine.
-
+Below there are the steps to follow when approving invalid categories:
 
 * Single Columns
-* Quick approval
+  - first open the dataset you want to approve
+  - click on the data tab
+  - look for the column you want to approve
+  - click on the approve link in the footer of the column (hand symbol) or on the approve button in the action bar on the right hand side
+  - Go through the steps of the wizard and approve the metadata and data
 
+* Quick approval
+  - first open the dataset you want to approve
+  - click on approve button in the action bar on the right hand side
+  - click on quick approve button in the action bar on the right hand side
+  - Quick approval only allows to change datagroup and datatype
 
 Create paper proposal
 ====
@@ -365,3 +379,7 @@ A paper proposal requests data from the data owners. You can see the data
 requests from other users on the top right corner next to the main navigtion.
 
 [[assets/images/data_requests.png]]
+
+You find dataset votes, board related votes and your votes history there. You
+can click on the small eye symbol to mark the messages as read (will move them
+to the history).
