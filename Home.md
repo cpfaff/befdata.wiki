@@ -334,3 +334,8 @@ Step-by-step:
 
 4. If a dataset is not existing, create a placeholder dataset for this data. Communicate this to the data user.
 5. Link the new placeholder datasets to the paper proposal: Add dataset to paper proposal
+
+Data requests
+====
+
+A paper proposal requests data from the data owners. You can see the data requests from other users on the top right corner next to the main navigtion. 
