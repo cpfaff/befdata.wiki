@@ -317,7 +317,7 @@ your local machine.
 Create paper proposal
 ====
 
-Although users can set up their own [[paper proposals]], often the data managers are asked to do so for the users. In this case the data managers can use such paper proposals for updating the list of datasets. Here is how: paper proposals are linked to datasets and data managers can use the information by the user on which data is used in a paper proposal to set up placeholders for datasets that are expected to come.
+Although users can set up their own paper proposals, often the data managers are asked to do so for the users. In this case the data managers can use such paper proposals for updating the list of datasets. Here is how: paper proposals are linked to datasets and data managers can use the information by the user on which data is used in a paper proposal to set up placeholders for datasets that are expected to come.
 
 Data managers can set up paper proposals and placeholder dataset without having to login as the user, but they will have to remove themselves from the list of owners. 
 
