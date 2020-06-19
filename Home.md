@@ -237,49 +237,50 @@ spreadsheet which stores metadata and data of a single research project in a
 one place. The template can be downloaded (see below) from your Instance of
 BEFdata and you can use it to fill it out with your data and metadata!
 
-Get a template Spreadsheet:
+* Get a template Spreadsheet:
 
-First click on datasets. On the right hand side you find the action bar. Here
-you find a plus button which you can click on to add a datasets to the database
-database.
+First click on datasets in the main navigation. On the right hand side you find
+the action bar. Here you find a download section with a button that lets you
+download a template datasets.
 
 [[assets/images/datasets_add_dataset.png]]
 
-It will present you with a page for uploading datasets. On the right hand side
-you find some help text for each of the data exchange options. Here you can
-download the template.
+You download a spreadsheet workbook with 5 sheets. The fields in the
+spreadsheet come with help text associated so to guide you through the
+documentationh process.
 
-* Click on the help text highlighted reading "empty workbook template"
-
-[[assets/images/datasets_add_dataset_options.png]]
-
-You download a spreadsheet with 5 sheets. The fields in the spreadsheet come
-with help text associated to help guide you in filling out the document.
-
-The first sheet contains general metadata
+The first sheet contains general metadata. Here you can fill in a title People,
+study design and time related information. Always fill your information into
+the black boxed fields.
 
 [[assets/images/workbook_sheet_one.png]]
 
-The second contains acknowledgements
+The second contains acknowledgements. Here you can mention people that helped
+you with part of your data collection. For example if you had help identifying
+species you can mention the people and reference them to the according part of
+the data by providing the column header from your raw data.
 
 [[assets/images/workbook_sheet_two.png]]
 
-The third contains a detailed description for the columns in your raw data
-(e.g. data groups, units, etc)
+The third sheet contains a detailed description for the columns in your raw
+data sheet. You can fill out e.g. units, keywords or data groups (More on this
+later), etc.
 
 [[assets/images/workbook_sheet_three.png]]
 
-The fourth contains metadata about categorical columns (abbreviations, long
-forms and descriptions)
+The fourths sheet contains metadata about the categorical columns in your
+dataset. You can store used abbreviations, thier long forms and category
+descriptions. This is useful to make your categories meaning transparent.
 
 [[assets/images/workbook_sheet_four.png]]
 
-The last sheet is an empty one which you can fill with your raw data.
+The last sheet in the workbook is an empty one which you can fill with your raw
+data. The first row stores the header.
 
-Upload
+* Upload
 
-When you have finished the workook you can upload and import it into the
-database. Therefore simply select youf file for upload. Click on "create" and
+When you have finished filling the workook you can upload and import it into
+the database. Therefore select youf file for upload. Click on "create" and
 wait.
 
 [[assets/images/datasets_add_dataset_options.png]]
