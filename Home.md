@@ -4,11 +4,9 @@ Welcome to the BEFdata documentation wiki
 BEFdata is a web based research database and data management system. It makes
 it easy to store and harmonize data which is originating from different but
 related research groups. It comes with an integration into the R statistical
-environment for analysing the data. Thus it allows a research unit to host,
-share, document, and analyse its data. In this wiki you find all information
-which is required in the context of BEFdata. It includes instructions on how to
-setup a production system, and all documentation about administration and the
-end-user tasks.
+environment for analysing the data (rBEFdata). Thus it allows a research unit
+to host, share, document, and analyse its data. In this wiki you find all
+information required to setup and use BEFdata.
 
 Setup
 ===
@@ -23,12 +21,128 @@ Development
 This sections describes how to set up a development environment for BEFdata on
 a Linux machine.
 
-* ...
+1. Prerequisites
+
+Install the following on your system.
+
+* Ruby 2.3.8 (You can use a ruby version manager e.g. rvm)
+* PostgreSql (version <= 9.6.15)
+* ImageMagick
+* Node.js
+
+2. Download the source code
+
+* You can e.g. use the `git clone` command or the
+  [download](https://github.com/cpfaff/befdata/archive/master.zip) button to
+  retrieve the source of the project
+
+You can find the latest stable version on the branch with the greatest version
+number (e.g. v1.6.1) After you cloned the project you should checkout that
+branch (e.g. `git checkout v1.6.3`).
+
+3. Install the bundle
+
+When you have setup ruby you can install the bundler gem.
+
+```
+gem install bundler
+```
+
+If you are in the root folder of the BEF-Data application you can issue the
+command below which will install all required libraries.
+
+```
+bundle install
+```
+
+4. Configure the software
+
+You can use the template configuration files in the project `config/` folder.
+The template files are all named with the appendix `.dist`. When you remove the
+`.dist` from the name of the file, the application will start to use it for it
+for configuration. You need to rename these:
+
+```
+configuration.yml.dist -> configuration.yml
+database.yml.dist -> database.yml
+application.yml.dist -> appication.yml
+mailer.yml.dist -> mailer.yml
+secrets.yml.dist -> secrets.yml
+```
+
+Afterwards you need to open them and make your changes to the configuration
+according to your needs. The files are commented so you can understand what the
+separate options do.
+
+* Create a secret key for the default local environment (development)
+
+```
+bundle exec rake secret
+```
+
+You copy and paste it into the configuration file in the appropriate
+section (development)
+`config/secrets.yml`
+
+* Set up the database
+
+We are using postgres as database backend. First you need to configure your
+local postgres installation. You should change the password of the root user in
+postgres which is named postgres. When you have done this create a new user for
+your BEFadta instance and a database you want to use in our application. Make
+the new user the owner of the database.
+
+* Connect to the database
+
+In the configuration file `config/database.yml` you can set the `host` the
+`database` the `username` and `password` for different environments
+(`production`, `test`, `development`). As we are running this on a local
+computer we, for now you use the `development` settings. Add all information to
+the section from the your postgres database setup.
+
+4. Configure ImageMagick
+
+The ImageMagick `convert` command is used to create thumbnails of the user
+uploaded avatar images in conjunction with the paperclip gem. Thus convert
+needs to be accessible by paperclip. You have to set the path to the executable
+in the configuration file of the environment you are running BEFdata in. For
+example in production `config/environments/development.rb`.
+
+```
+# setup paperclip
+Paperclip.options[:command_path] = '/usr/bin'
+Paperclip.options[:log] = false
+```
+
+5. Initialize the database
+
+Now you are ready to initialize the database. For this you can use the commands
+below.
+
+```
+# setup the database
+bundle exec rake db:setup
+
+# fill the database with default values
+bundle exec rake db:seed
+```
+
+6. Run a local server
+
+Afterwards you can point your favorite browser to `localhost:3000` in the
+address bar. should find your very own BEFdata instance. You can login with the
+username "Admin" and the password "test". You should change that password in
+the profile of the user.
+
+```
+bundle exec rails server
+```
+
 
 Production
 ====
 
-* ...
+* ... (will come later)
 
 
 
