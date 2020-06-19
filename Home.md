@@ -314,3 +314,17 @@ your local machine.
 * Quick approval
 
 
+Create paper proposal
+====
+
+Although users can set up their own paper proposals, often the data managers are asked to do so for the users. In this case the data managers can use such paper proposals for updating the list of datasets. Here is how: paper proposals are linked to datasets and data managers can use the information by the user on which data is used in a paper proposal to set up placeholders for datasets that are expected to come.
+
+Data managers can set up paper proposals and placeholder dataset without having to login as the user, but they will have to remove themselves from the list of owners.
+
+Admins can approve project board and data owner votes for a paper proposal.
+
+Step-by-step:
+
+Set up the paper proposal like any user would do, you do not have to log in as this user.
+Choose the correct user as main author of the proposal. Choose the correct project. Make use of typing the first letters of the user and the project, you will be guided to the appropriate entry.
+Add the other authors as "Main contributors". If there are authors that are not members of your project, mention them in the comments of the proposal. You can also ask the authors, if these persons should be included into the project database. As a rule of thumb: Everybody owning data should also be member of the project, since otherwise the ownership of the data cannot be tracked.
