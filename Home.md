@@ -228,6 +228,22 @@ purposes.
 
 You can adjust these roles while creating or editing a user profile.
 
+
+Manage keywords (admin)
+====
+
+Keywords can be used to tag your datasets. You can add them in the metadata in
+the form of your datasets on the portal or from your workbook (see add data
+section). Finally the keywords help to find your data in the portal. They are
+presented for selection in the search interface of the data in the portal. Over
+time your portal likely grows a large pool of diverse keywords. It is a godd
+idea to maintain that pool to incrase its utility. For this you can navigate to
+the keywords tag. You can search for keywords and sort them here. Finally you
+can select keywords by simply klicking on them. They will get highlighted if
+selected. Depending on the ammount of selected keywords different tools become
+available in the action bar on the right hand side. You can rename, merge and
+delete keywords here.
+
 Add Data
 ====
 
