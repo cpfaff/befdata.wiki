@@ -228,22 +228,6 @@ purposes.
 
 You can adjust these roles while creating or editing a user profile.
 
-
-Manage keywords (admin)
-====
-
-Keywords can be used to tag your datasets. You can add them in the metadata in
-the form of your datasets on the portal or from your workbook (see add data
-section). Finally the keywords help to find your data in the portal. They are
-presented for selection in the search interface of the data in the portal. Over
-time your portal likely grows a large pool of diverse keywords. It is a godd
-idea to maintain that pool to incrase its utility. For this you can navigate to
-the keywords tag. You can search for keywords and sort them here. Finally you
-can select keywords by simply klicking on them. They will get highlighted if
-selected. Depending on the ammount of selected keywords different tools become
-available in the action bar on the right hand side. You can rename, merge and
-delete keywords here.
-
 Add Data
 ====
 
@@ -391,11 +375,81 @@ Step-by-step:
 Data requests
 ====
 
-A paper proposal requests data from the data owners. You can see the data
-requests from other users on the top right corner next to the main navigtion.
+If you create a paper proposal (see create a paper proposal) you can request
+access to data from other data owners on the portal. You you receive a request
+for the data that you own you can see it on the top right corner next to the
+main navigation. In that information bar the icon for data requests will be
+highlighted in green color and show a count of request for you to check and
+decide upon. If you click on the dataset request icon you will get to an
+overview shown below.
 
 [[assets/images/data_requests.png]]
 
-You find dataset votes, board related votes and your votes history there. You
-can click on the small eye symbol to mark the messages as read (will move them
-to the history).
+There you find notifications on dataset requests that address your data. You
+can vote on them and decide to grant or reject access to your data and comment
+e.g. to request changes. You can also use the opportunity and read into the
+proposal in more detail, get in contact with the requester(s) to discuss about
+the conditions of a new collaboration.
+
+Members of the project board also find board related notifications here. They
+will be asked about every paper proposal and have the responsibility to decide
+if a new research proposal will be granted or not.
+
+Further you also find the votes history there. You can click on the small eye
+symbol on on of the items in your notifications to mark the messages as read or
+unread. If it is read it will be moved to the history for reference.
+
+Notifications
+====
+
+BEFdata offers a notification system which is triggered on changes of datasets.
+The dataset owner can send a message to inform the people which have downloaded
+the data or used it in a proposal.
+
+To send the message to other people, go to the page of the dataset that you
+have changed. The system prepares a new message for you to send. You can click
+on the small glider symbol to edit and send the message.
+
+[[assets/images/notify_on_dataset_changes.png]]
+
+You can edit the message to your liking. Be as precise as possible to make
+clear what you have changed. Finally you can decide who will get informed and
+you can send the message.
+
+If you receive a new message on changes of dataset of other users that you
+used, you can see it in the top right corner next to the main navigation. In
+that information bar the icon for notifications will be highlighted in green
+color and show a count of new notifications for you to check. You can click on
+the icon and get a detailed overview of the messages to read.
+
+[[assets/images/data_requests.png]]
+
+Manage keywords (admin)
+====
+
+Keywords can be used to tag your datasets. You can add them in the metadata in
+the form of your datasets on the portal or from your workbook (see add data
+section). Finally the keywords help to find your data in the portal. They are
+presented for selection in the search interface of the data in the portal. Over
+time your portal likely grows a large pool of diverse keywords. It is a godd
+idea to maintain that pool to incrase its utility. For this you can navigate to
+the keywords tag. You can search for keywords and sort them here. Finally you
+can select keywords by simply klicking on them. They will get highlighted if
+selected. Depending on the ammount of selected keywords different tools become
+available in the action bar on the right hand side. You can rename, merge and
+delete keywords here.
+
+Manage datagroups and their categories (Admin)
+====
+
+Categories belong to datagroups. Datagroups are an essential tool in BEFdata as
+they allow linking similar content in your datacolumns across the whole project
+database. Finally this allows you to manage these categories like keywords as a
+pool of known values to a category (e.g. names of research plots). When you
+link a column of a new dataset to an existing pool, the categories in your
+dataset a are compared against the known values. Not known values are presented
+to you in the validation (see validate data) for you to accept or correct them
+if necessary.
+
+
+
