@@ -416,6 +416,8 @@ You can edit the message to your liking. Be as precise as possible to make
 clear what you have changed. Finally you can decide who will get informed and
 you can send the message.
 
+[[assets/images/notify_on_dataset_changes_dialogue.png]]
+
 If you receive a new message on changes of dataset of other users that you
 used, you can see it in the top right corner next to the main navigation. In
 that information bar the icon for notifications will be highlighted in green
