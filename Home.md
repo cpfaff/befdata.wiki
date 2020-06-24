@@ -434,28 +434,24 @@ the form of your datasets on the portal or from your workbook (see add data
 section). Finally the keywords help to find your data in the portal. They are
 presented for selection in the search interface of the data in the portal.
 
-
 [[assets/images/dataset_index_search.png]]
 
-Over time your portal likely grows a large pool of diverse keywords. It is a
-godd idea to maintain that pool to incrase its utility. For this you can
-navigate to the keywords tag. You can search for keywords and sort them here.
-Finally you can select keywords by simply klicking on them. They will get
-highlighted if selected. Depending on the ammount of selected keywords
-different tools become available in the action bar on the right hand side. You
-can rename, merge and delete keywords here.
+Over time your portal likely grows a diverse pool of keywords. It is a good
+idea to maintain that pool to increase its utility. For this you can navigate
+to the keywords tab in your main navigation. You can search for keywords and
+sort them here. Finally you can select keywords by simply clicking on them.
+They will get highlighted if selected. Depending on the amount of selected
+keywords different tools become available in the action bar on the right hand
+side. You can rename (min 1 selected), merge (min 2 selected) and delete
+keywords here (min 1 selected).
 
 Manage datagroups and their categories (Admin)
 ====
 
-Categories belong to datagroups. Datagroups are an essential tool in BEFdata as
-they allow linking similar content in your datacolumns across the whole project
-database. Finally this allows you to manage these categories like keywords as a
-pool of known values to a category (e.g. names of research plots). When you
-link a column of a new dataset to an existing pool, the categories in your
-dataset a are compared against the known values. Not known values are presented
-to you in the validation (see validate data) for you to accept or correct them
-if necessary.
-
-
-
+Datagroups are an essential tool in BEFdata as they allow linking similar
+content across the whole project database. For categorical columns the pool is
+like a collection known or valid values to a category (e.g. names of research
+plots). When you link a column of a new dataset to an existing pool, the
+categories in your dataset are compared against the known values. Unknown
+values are presented to you during the validation step (see validate data) so
+you can accept as they are or correct them if necessary.
