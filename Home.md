@@ -233,9 +233,9 @@ Add Data
 
 Datasets can be added in several ways. BEFdata accepts data in Excel (2013) and
 CSV format. For the best results and convenience It provides a predefined
-spreadsheet which stores metadata and data of a single research project in a
-one place. The template can be downloaded (see below) from your Instance of
-BEFdata and you can use it to fill it out with your data and metadata!
+spreadsheet which stores metadata and data of a single research project in one
+place. The template can be downloaded (see below) from your Instance of BEFdata
+and you can use it for your own data and metadata!
 
 * Get a template Spreadsheet:
 
