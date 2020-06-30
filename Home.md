@@ -1,19 +1,21 @@
 Welcome to the BEFdata documentation wiki
 ==
 
-BEFdata is a web based research database and data management system. It makes
-it easy to store and harmonize data which is originating from different but
-related research groups. It comes with an integration into the R statistical
-environment for analysing the data (rBEFdata). Thus it allows a research unit
-to host, share, document, and analyse its data. In this wiki you find all
-information required to setup and use BEFdata.
+BEFdata is a web based research database and data management system for
+biodiversity related research consorita. The software makes it easy to store,
+harmonize and share closely realted data amongst scientists. It also comes with
+a built in integration into the R statistical environment. The R package allows
+to exchange data and metadat with the portal software. This enables a project
+to access data hosted online, to share, document, and analyse the data. In this
+wiki you find all information required to setup and use BEFdata.
 
 Setup
 ===
 
-The following sections detail how to setup a BEFdata instance. It is
-distinguished between a development environment installed on a local computer
-and a production system serving the application to the public via a web-server.
+The following sections about the setup will detail how to get a BEFdata
+instance up and running. It is divided between a description for development
+environments installed on a local computer and production systems serving the
+application to the public via a web-server.
 
 Development
 ====
@@ -37,19 +39,21 @@ Install the following on your system.
   retrieve the source of the project
 
 You can find the latest stable version on the branch with the greatest version
-number (e.g. v1.6.1) After you cloned the project you should checkout that
+number (e.g. v1.6.3) After you cloned the project you should checkout that
 branch (e.g. `git checkout v1.6.3`).
 
-3. Install the bundle
+3. Install bundler
 
-When you have setup ruby you can install the bundler gem.
+When you have setup ruby you can install bundler gem. It acts as a package
+manger for the rails application.
 
 ```
 gem install bundler
 ```
 
-If you are in the root folder of the BEF-Data application you can issue the
-command below which will install all required libraries.
+Open an console in the root folder of the BEF-Data application. Then you can
+issue the command below which will install all required libraries for BEFdata
+to run.
 
 ```
 bundle install
@@ -59,8 +63,8 @@ bundle install
 
 You can use the template configuration files in the project `config/` folder.
 The template files are all named with the appendix `.dist`. When you remove the
-`.dist` from the name of the file, the application will start to use it for it
-for configuration. You need to rename these:
+`.dist` from the name of the file, the application will pick up their contents
+on start and use it for it for configuration. You need to rename these:
 
 ```
 configuration.yml.dist -> configuration.yml
@@ -71,8 +75,7 @@ secrets.yml.dist -> secrets.yml
 ```
 
 Afterwards you need to open them and make your changes to the configuration
-according to your needs. The files are commented so you can understand what the
-separate options do.
+according to your needs. The files are commented pretty well.
 
 * Create a secret key for the default local environment (development)
 
@@ -80,8 +83,9 @@ separate options do.
 bundle exec rake secret
 ```
 
-You copy and paste it into the configuration file in the appropriate
-section (development)
+Copy and paste it into the configuration file in the appropriate section
+(development) in the secrets file.
+
 `config/secrets.yml`
 
 * Set up the database
@@ -129,10 +133,10 @@ bundle exec rake db:seed
 
 6. Run a local server
 
-Afterwards you can point your favorite browser to `localhost:3000` in the
-address bar. should find your very own BEFdata instance. You can login with the
-username "Admin" and the password "test". You should change that password in
-the profile of the user.
+Afterwards you can point your favorite browser to following local address
+`localhost:3000`. There you should find your own BEFdata instance running. You
+can login with the username "admin" and the password "test". You should change
+that password in the profile of that user (see first login below).
 
 ```
 bundle exec rails server
@@ -145,14 +149,13 @@ Production
 * ... (will come later)
 
 
-
 First login
 ====
 
-BEFdata comes with a predefined administrator account. After the setup you can
-use this login with its default password. It is advised to change the password
-of the administrator account right on the first login. You can do this on the
-user profile page.
+BEFdata comes with a predefined administrator account. After setup you can use
+this login and the default password (admin/test). It is advised to change the
+password of the administrator account right on the first login. You can do this
+via the user profile page.
 
 Default:
 
@@ -179,13 +182,14 @@ Change:
 Create accounts (admin)
 ====
 
-At the moment there is no user self registration. Administrators can create
-accounts for other users in the project. The steps below create a new user:
+At the moment the softare does not offer user self registration. Administrators
+have to create accounts for other users in the project. The steps below create
+a new user:
 
 Click on staff:
 
-You get the index of your staff. On the right hand side you find the action
-bar. Here you find a plus button which you can click on to add a user.
+You get the overview of all staff. On the right hand side you find the action
+bar. Here you find a plus button which you can click to add a user.
 
 [[assets/images/staff_add_user.png]]
 
@@ -196,37 +200,38 @@ Fill out the form for the user.
 Select Roles:
 
 BEFdata has a role system to adjust rights of logged in users. Depending on the
-role of the user the user-interface will offer more or less options (e.g.
-managing datasets of others and voting for new projects). The currently
-available roles are listed below and described below:
+role of the user the interface will offer more or less options (e.g. managing
+datasets of others and voting for new projects). The currently available roles
+are listed described below:
 
 [[assets/images/user_form_edit_roles.png]]
 
 Admin
 
 The administrator is the super-user account and has the right to do anything
-from adding and manging users, managing projects and dataset up to project
-board related tasks. Here he can decide and vote vote for new projects, or take
-action and vote in the name of other users.
+from adding and manging users, managing projects and datasets up to project
+board related tasks like voting for new projects. He can also take actions on
+behalf of other users.
 
 Data Admin
 
 The data administrator is allowed to manage the data of all users. He can add
-new datasets, mange the data and the metadata of other users.
+new datasets, mange the data and the metadata.
 
 Project Board
 
-Members of the project board take a leading role in guiding the overall
-project. When a new proposal is created in the project, they have the first
-vote if this proposal is going to be accepted or not (or under which
+Members of the project board take a leading role guiding the overall project.
+When a new proposal is created from a user in the project, they have have the
+first vote on if this proposal is going to be accepted or not (or under which
 conditions, see also the paper proposals section).
 
 Alumni
 
-They have no special rights. This role keeps old project members for reference
-purposes.
+They have no special rights. This role basically allows to keep old project
+members in for reference purposes.
 
-You can adjust these roles while creating or editing a user profile.
+The roles can be adjusted by an administrator in the profile page for each
+user.
 
 Add Data
 ====
@@ -234,20 +239,19 @@ Add Data
 Datasets can be added in several ways. BEFdata accepts data in Excel (2013) and
 CSV format. For the best results and convenience It provides a predefined
 spreadsheet which stores metadata and data of a single research project in one
-place. The template can be downloaded (see below) from your Instance of BEFdata
-and you can use it for your own data and metadata!
+place. An template can be downloaded from BEFdata and you can use it for your
+own data and metadata!
 
 * Get a template Spreadsheet:
 
 First click on datasets in the main navigation. On the right hand side you find
-the action bar. Here you find a download section with a button that lets you
-download a template datasets.
+the action bar. In there you see a download section with a button that lets you
+download a template workbook.
 
 [[assets/images/datasets_add_dataset.png]]
 
-You download a spreadsheet workbook with 5 sheets. The fields in the
-spreadsheet come with help text associated so to guide you through the
-documentationh process.
+The workbook contains 5 sheets. The fields in the spreadsheet come with help
+text associated so to guide you through the documentationh process.
 
 The first sheet contains general metadata. Here you can fill in a title People,
 study design and time related information. Always fill your information into
@@ -311,7 +315,7 @@ type.
 Each data group stores it's own controlled vocabulary, the Categories. If
 during validation there are categories detected, that are new to the data
 group, then these values are flagged as invalid and are presented to the user.
-You can then either correct the values or accept them as correct.
+You can either correct the values or accept them as correct.
 
 Below there are the steps to follow when approving invalid categories:
 
@@ -331,118 +335,97 @@ Below there are the steps to follow when approving invalid categories:
 Create paper proposal
 ====
 
-Although users can set up their own paper proposals, often the data managers
-are asked to do so for the users. In this case the data managers can use such
-paper proposals for updating the list of datasets. Here is how: paper proposals
-are linked to datasets and data managers can use the information by the user on
-which data is used in a paper proposal to set up placeholders for datasets that
-are expected to come.
-
-Data managers can set up paper proposals and placeholder dataset without having
-to login as the user, but they will have to remove themselves from the list of
-owners.
-
-Admins can approve project board and data owner votes for a paper proposal from
-the sidebar in the according proposal.
+Each user can set up a paper proposal. You can create a proposal based on
+exising datasets or without data in case the data is not yet collected in the
+project.
 
 Step-by-step:
 
-1. Set up the paper proposallike any user would do, you do not have to log in
-   as this user.
+1. a) With existing data: First select the datasets you want to use in the
+   proposal. You can click on the cart icons on datasets to do this. Afterwards
+   click on the cart icon in the top right corner (it should show the count of
+   dataset currently selected). There you can click on create proposal from
+   cart in the right hand actionbar. Adapt all metadata and save the proposal.
 
-2. Choose the correct user as main author of the proposal. Choose the correct
-   project. Make use of typing the first letters of the user and the project,
-   you will be guided to the appropriate entry.
-
-3. Add the other authors as "Main contributors". If there are authors that are
-   not members of you project, mention them in the comments of the proposal.
-   You can also ask the authors, if these persons should be included into the
-   project database. As a rule of thumb: Everybody owning data should also be
-   member of the project, since otherwise the ownership of the data cannot be
-   tracked.
-
-4. Identify the datasets used in this paper proposal. Have them open in
-   separate tabs, so you can copy and paste them later. A good start for
-   looking for datasets is to go to the page of the project or the author of
-   the proposal.
-
-5. If a dataset is not existing, create a placeholder dataset for this data.
-   Communicate this to the data user.
-
-6. Link the new placeholder datasets to the paper proposal: Add dataset to
-   paper proposal
+   b) With non existing data: Click on papers. On the index page in the
+   actionbar you find a plus button for adding a proposal. Fill out the
+   metadata and save it. Add information about which data you might want to
+   collect and send the proposal to the project board without data. Adapt all
+   metadata and save the proposal.
 
 Data requests
 ====
 
 If you create a paper proposal (see create a paper proposal) you can request
-access to data from other data owners on the portal. You you receive a request
-for the data that you own you can see it on the top right corner next to the
-main navigation. In that information bar the icon for data requests will be
-highlighted in green color and show a count of request for you to check and
-decide upon. If you click on the dataset request icon you will get to an
-overview shown below.
+access to data from other users on the portal. The data owner receives the
+request for data access wich can be seen on the top right corner next to the
+main navigation. The icon for data requests will be highlighted in green color
+and show a the count of new request for you to check. If you click on it you
+will get an overview.
 
 [[assets/images/data_requests.png]]
 
-There you find notifications on dataset requests that address your data. You
-can vote on them and decide to grant or reject access to your data and comment
-e.g. to request changes. You can also use the opportunity and read into the
-proposal in more detail, get in contact with the requester(s) to discuss about
-the conditions of a new collaboration.
+In that overview you find all notifications on dataset requests which requset
+your data. You can vote on them and decide to grant or reject access to your
+data and comment e.g. to request changes on the proposal. You can also use the
+opportunity and read into the proposal in more detail, get in contact with the
+requester(s) to discuss about the conditions of a new collaboration.
 
-Members of the project board also find board related notifications here. They
-will be asked about every paper proposal and have the responsibility to decide
-if a new research proposal will be granted or not.
+Members of the project board also find board related notifications in that
+overview. They will be asked about every paper proposal first and have the
+responsibility to decide if a new research proposal will be granted or not.
 
 Further you also find the votes history there. You can click on the small eye
-symbol on on of the items in your notifications to mark the messages as read or
+symbol on the of the items in your notifications to mark the messages as read or
 unread. If it is read it will be moved to the history for reference.
 
 Notifications
 ====
 
 BEFdata offers a notification system which is triggered on changes of datasets.
-The dataset owner can send a message to inform the people which have downloaded
-the data or used it in a proposal.
+The dataset owner or administrators can send a message to inform people which
+have downloaded the data or used it in a proposal before.
 
-To send the message to other people, go to the page of the dataset that you
-have changed. The system prepares a new message for you to send. You can click
-on the small glider symbol to edit and send the message.
+To send a notification to other people, go to the page of the dataset that you
+have changed. Click on the "Changes" tab. There the the system prepares a new
+message on each registered change on the data. You can click on the small
+glider symbol on the generated message.
 
 [[assets/images/notify_on_dataset_changes.png]]
 
-You can edit the message to your liking. Be as precise as possible to make
-clear what you have changed. Finally you can decide who will get informed and
-you can send the message.
+You can edit the message in the opening dialogue to your liking. Be as precise
+as possible to make clear what you have changed so the recipients know how to
+act accordingly (e.g. adapt their analyses, scripts etc.). Finally you can
+decide who will get informed and you can send the message.
 
 [[assets/images/notify_on_dataset_changes_dialogue.png]]
 
-If you receive a new message on changes of dataset of other users that you
-used, you can see it in the top right corner next to the main navigation. In
-that information bar the icon for notifications will be highlighted in green
-color and show a count of new notifications for you to check. You can click on
-the icon and get a detailed overview of the messages to read.
+If you receive such a message from other users, you find it in the top right
+corner next to the main navigation. The icon for notifications will be
+highlighted in green color and show a count of new notifications for you to
+check. You can click on the icon and get a detailed overview of the messages to
+read. Finally you can mark them as read.
 
 [[assets/images/data_requests.png]]
 
 Manage keywords (admin)
 ====
 
-Keywords can be used to tag your datasets. You can add them in the metadata in
-the form of your datasets on the portal or from your workbook (see add data
-section). Finally the keywords help to find your data in the portal. They are
-presented for selection in the search interface of the data in the portal.
+Keywords can be used to tag your datasets. You can add them editing the
+metadata of your datasets on the portal. Another option is to enter the
+keywords right in the workbook (see add data section). The keywords can help to
+search your data in the portal. They are offered as filter in the search
+interface of the data in the portal.
 
 [[assets/images/dataset_index_search.png]]
 
-Over time your portal likely grows a diverse pool of keywords. It is a good
-idea to maintain that pool to increase its utility. For this you can navigate
-to the keywords tab in your main navigation. You can search for keywords and
-sort them here. Finally you can select keywords by simply clicking on them.
-They will get highlighted if selected. Depending on the amount of selected
-keywords different tools become available in the action bar on the right hand
-side. You can rename (min 1 selected), merge (min 2 selected) and delete
+As everybody is allowed to add keywords a diverse pool of keywords can grow
+over time. It is a good idea to maintain that pool to increase its utility.
+Navigate to the keywords tab in your main navigation. You can search for
+keywords and sort them here. You can select keywords by clicking on them. They
+will get highlighted in green if selected. Depending on the count of selected
+keywords, different tools from the action bar on the right hand side become
+available. You can rename (min 1 selected), merge (min 2 selected) and delete
 keywords here (min 1 selected).
 
 Manage datagroups and their categories (Admin)
@@ -450,8 +433,8 @@ Manage datagroups and their categories (Admin)
 
 Datagroups are an essential tool in BEFdata as they allow linking similar
 content across the whole project database. For categorical columns the pool is
-like a collection known or valid values to a category (e.g. names of research
-plots). When you link a column of a new dataset to an existing pool, the
-categories in your dataset are compared against the known values. Unknown
+like a collection of known or valid values to a category (e.g. names of
+research plots). When you link a column of a new dataset to an existing pool,
+the categories in your dataset are compared against the known values. Unknown
 values are presented to you during the validation step (see validate data) so
-you can accept as they are or correct them if necessary.
+you can accept them they are or correct them if necessary.
