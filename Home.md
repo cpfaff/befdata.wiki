@@ -202,14 +202,26 @@ Change:
 * Save User
 
 
-Create new projects (admin)
+Projects
 ====
+
+As an admin you can not only maintain the metadata of existing projects. You
+can also create new ones. To craete a new project first click on projects in
+the main navigation.
 
 [[assets/images/main_navigation_projects.png]]
 
+In the actionbar on the right hand side you have to click on the plus symbol.
+
 [[assets/images/actionbar_add_project.png]]
 
+Then you get a form where you can fill out all information about the new
+project. You can also associate people to the project here. Attachments like
+project proposals can be attached later (see below).
+
 [[assets/images/metadata_form_add_project.png]]
+
+
 
 Create accounts (admin)
 ====
