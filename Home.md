@@ -201,6 +201,16 @@ Change:
 
 * Save User
 
+
+Create new projects (admin)
+====
+
+[[assets/images/main_navigation_projects.png]]
+
+[[assets/images/actionbar_add_project.png]]
+
+[[assets/images/metadata_form_add_project.png]]
+
 Create accounts (admin)
 ====
 
@@ -460,3 +470,11 @@ research plots). When you link a column of a new dataset to an existing pool,
 the categories in your dataset are compared against the known values. Unknown
 values are presented to you during the validation step (see validate data) so
 you can accept them they are or correct them if necessary.
+
+Use it with R
+====
+
+You can use the R statistics package rBEFdata to download and analyse your data.
+
+* Install the package
+* You need your credentials (in your profile)
