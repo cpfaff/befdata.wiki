@@ -149,6 +149,29 @@ Production
 * ... (will come later)
 
 
+Main navigation and info bar
+====
+
+On the top of BEFdata you find the main navigation. Depending on your role in
+the project different entries will be visible to you. On the right hand side
+next to the main navigation is the information bar. It will inform you about
+requests to your data and about changes of data from others that you have used
+in your projects. It also contains a link to you personal profile and a
+reference to the cart (see create a paper proposal)
+
+[[assets/images/main_navigation_bar.png]]
+
+Side navigation or action bar
+====
+
+On the right hand side of BEFdata you find the action bar. Depending on your
+role in the project and the context (e.g. dataset, projects) different entries
+will be visible here to you. They are separated into different sections e.g.
+like information, tools or edit.
+
+[[assets/images/side_actionbar.png]]
+
+
 First login
 ====
 
@@ -177,20 +200,6 @@ Change:
 [[assets/images/user_form_edit_password.png]]
 
 * Save User
-
-
-Main navigation and info bar
-====
-
-On the top of BEFdata you find the main navigation. Depending on your role in
-the project different entries will be visible to you. On the right hand side
-next to the main navigation is the information bar. It will inform you about
-requests to your data and about changes of data from others that you have used
-in your projects. It also contains a link to you personal profile and a
-reference to the cart (see create a paper proposal)
-
-[[assets/images/main_navigation_bar.png]]
-
 
 Create accounts (admin)
 ====
