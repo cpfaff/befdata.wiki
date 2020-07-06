@@ -221,7 +221,17 @@ project proposals can be attached later (see below).
 
 [[assets/images/metadata_form_add_project.png]]
 
+If you view a project page you find an overview of various tabs with different
+content like the project metadata, associated users, datasets, and project
+internal proposals and finally attachments. If you click on the paper clip
+symbol you can add a new attachment. Each attachment has its own actions to
+allow editing or deleting them.
 
+[[assets/images/projects_add_attachment.png]]
+
+[[assets/images/projects_add_attachment_form.png]]
+
+[[assets/images/projects_add_attachment_list.png]]
 
 Create accounts (admin)
 ====
