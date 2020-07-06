@@ -227,9 +227,17 @@ internal proposals and finally attachments. If you click on the paper clip
 symbol you can add a new attachment. Each attachment has its own actions to
 allow editing or deleting them.
 
+Click on the paperclip:
+
 [[assets/images/projects_add_attachment.png]]
 
+A form opens where you can select a file and add some description.
+
 [[assets/images/projects_add_attachment_form.png]]
+
+Finally the new attachment is listed in the overview of attachments in the
+project. You can download, edit and delete each attachment using the buttons in
+the footer of each listed item.
 
 [[assets/images/projects_add_attachment_list.png]]
 
