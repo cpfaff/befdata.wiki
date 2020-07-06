@@ -241,10 +241,12 @@ the footer of each listed item.
 
 [[assets/images/projects_add_attachment_list.png]]
 
-Create accounts (admin)
+Users
 ====
 
-At the moment the softare does not offer user self registration. Administrators
+* Create a new user
+
+At the moment BEFdata does not offer user self registration. Administrators
 have to create accounts for other users in the project. The steps below create
 a new user:
 
@@ -294,6 +296,18 @@ members in for reference purposes.
 
 The roles can be adjusted by an administrator in the profile page for each
 user.
+
+* User profile page
+
+You reach you user profile by clicking on the small user icon on the right hand
+side of the main navigation.
+
+[[assets/images/user_profile_page.png]]
+
+If you view a user page you find an overview of various tabs with different
+content like projects, datasets, and project internal proposals. You also find
+your personal credentials here. These are are important as you need them when
+you want to access your data with the R package (see using rBEFdata).
 
 Add Data
 ====
